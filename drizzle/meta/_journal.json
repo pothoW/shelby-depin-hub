@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1773058536213,
+      "tag": "0000_vengeful_the_anarchist",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1773058918568,
+      "tag": "0001_parched_fat_cobra",
+      "breakpoints": true
+    }
+  ]
+}
